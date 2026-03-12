@@ -1,0 +1,2 @@
+# 依赖 mobile_agent（其下可接 uiautomator_android 或 uiautomator_harmony）
+-e ../mobile_agent
